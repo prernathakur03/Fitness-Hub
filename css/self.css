@@ -1,0 +1,117 @@
+.font_color{
+    color: #e21ad8;
+}
+
+.font_size{
+    font-size: 220%;
+}
+
+.text_font_size{
+    font-size: medium;
+}
+
+.font_size_user{
+    font-size: 250%;
+}
+
+.background_color{
+    background-color: rgb(49, 157, 230);
+}
+
+.text_color{
+    color:#007bff;
+}
+
+.user_color{
+    color: #e21ad8;
+}
+
+.line_design{
+    height: 2px;
+    background-color: rgb(49, 157, 230);
+}
+
+.icon-circle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #007bff; 
+  border-radius: 50%;
+  width: 2.5rem;  
+  height: 2.5rem;
+}
+
+.font_style{
+   font-style:unset; 
+}
+
+.para_color{
+    color:#96b7db;
+    font-style: oblique;
+}
+
+.nav-btn{
+    display: inline-block;
+    padding: 0.5rem 0.5rem;
+    background: #e21ad8;
+    color:black;
+    border-radius: 0.5rem;
+    font-size: 1rem;
+    font-weight: 400;
+    transition: all 0.5s ease;
+}
+
+.nav-btn:hover{
+    background: #007bff;
+    color: beige;
+    box-shadow: 0 0 5px;
+}
+
+#menu-icon{
+    font-size: 3.6rem;
+    color:#007bff;
+    cursor: pointer;
+    display: none;
+}
+
+.span{
+    color:#007bff;
+}
+
+.img_theme{
+    width:auto;
+}
+
+/* services */
+
+.color-body{
+    background-color:#7794d3de;
+}
+
+.center-color{
+    color:rgb(46, 45, 46);
+}
+
+/* Aboutus */
+
+.heading{
+    color:#e21ad8;
+}
+
+/* Pricing section */
+
+.card-color{
+    color:#e21ad8;
+}
+
+.card_body{
+    background-color: #19191a;
+}
+
+.card-border{
+    border-color: #007bff;
+}
+
+.star-icon{
+    color:aliceblue;
+}

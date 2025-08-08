@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/self.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <script src="js/bootstrap.js"></script>
+</head>
+<body class="bg-dark">
+    <nav class="navbar navbar-expand-lg bg-dark">
+
+  <div class="container">
+    <a class="navbar-brand font_color font_size m-1"  href="#">
+    <img src="img/dumbell.png" height="60" width="60">
+    Fitness Hub
+    </a>
+    <div class='bx bx-menu' id="menu-icon"></div>
+    <button class="navbar-toggler background_color" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link background_color ps-4 pe-4 rounded-pill text-center m-2 text_font_size" aria-current="page" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link background_color ps-4 pe-4 rounded-pill text-center m-2 text_font_size" aria-current="page" href="services.html">Services</a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link background_color ps-4 pe-4 rounded-pill text-center m-2 text_font_size" aria-current="page" href="pricing.html">Pricing</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link background_color ps-4 pe-4 rounded-pill text-center m-2 text_font_size" aria-current="page" href="aboutus.html">About us</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link background_color ps-4 pe-4 rounded-pill text-center m-2 text_font_size" aria-current="page" href="contactus.html">Contact us</a>
+        </li>
+      </ul>
+    </div>
+          <a class="nav-link  text-center m-2" aria-current="page" href="#" data-bs-toggle="modal" data-bs-target="#login">
+            <i class="bi bi-person-circle user_color font_size_user"></i>
+          </a>
+          <!--<div class="top-btn">-->
+    
+</nav>
+<hr class="line_design">
+
+<!-- create a modal for login & registration -->
+
+  <div class="modal" id="login">
+    <div class="modal-dialog">
+      <div class="modal-content bg-dark border border-2 border-light text-white">
+        <div class="modal-header">
+          <h1 class="modal-title">Login</h1>
+          <button type="button" class="btn-close bg-light" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+         <div class="modal-body">
+
+        <div class="m-2">
+          <label class="form-label">Email</label>
+          <input type="email" placeholder="Enter Your Email...." class="form-control">
+        </div>
+        <div class="m-2">
+          <label class="form-label">Password</label>
+          <input type="password" placeholder="Enter password ..." class="form-control">
+        </div>
+
+      </div>
+
+      <div class="modal-footer" >
+        <button class="btn btn-light">Login</button>
+      </div>
+      </div>
+    </div>
+  </div>
+<!-- end modal code -->
+
+<!-- Pricing section start -->
+ <div class="container">
+    <div class="row">
+        <div class="col-sm-12">
+            <h1 class="text-center font_color"><span>OUR PLANS</span></h1>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-sm-3 mt-2">
+            <div class="card card_body card-border border-1 rounded-4">
+                <div class="card-header card-color text-center">
+                    <h2>BASIC</h2>
+                    <img src="img/star.png" width="29px" height="29px"> 
+                </div>
+                <div class="card-body text-center card-color">
+                   <h3><span><i class="bi bi-currency-rupee"></i>1,499/-</span></h3>
+                    <h5 class="card-title">Monthly Plan</h5>
+                    <h6>Best for short-term commitment and flexibility.</h6>
+                    <p class="card-text">Includes:
+
+                      Full-day gym access,
+
+                      Group classes (2/week),
+
+                      Locker & shower facilities &
+
+                      1 fitness consultation</p>
+                    <a href="#" class="btn btn-primary">Join now</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-sm-3 mt-2">
+            <div class="card card_body card-border border-1 rounded-4">
+                <div class="card-header card-color text-center">
+                    <h2>ELITE</h2>
+                    <img src="img/star.png" width="29px" height="29px"> <img src="img/star.png" width="29px" height="29px"> 
+                </div>
+                <div class="card-body text-center card-color">
+                   <h3><span><i class="bi bi-currency-rupee"></i>3,999/-</span></h3>
+                    <h5 class="card-title"> 3-Months Plan</h5>
+                    <h6>Great for regulars who want to stay consistent.</h6>
+                    <p class="card-text">Includes:
+
+                      All Monthly Plan benefits,
+
+                      1 personal training session/month,
+
+                      Body composition check (once every 6 weeks)</p>
+                    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#registerModal">Join now</button>
+                     <!-- Register Modal -->
+                     
+                              <div class="modal-footer">
+                                <button type="submit" class="btn btn-success">Register</button>
+                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                              </div>
+                            </form>
+                          </div>
+                        </div>
+                      </div> 
+                  </div>
+            </div>
+        </div>
+        <div class="col-sm-3 mt-2">
+            <div class="card card_body card-border border-1 rounded-4">
+                <div class="card-header card-color text-center">
+                    <h2>ELITE PRO</h2>
+                    <img src="img/star.png" width="29px" height="29px"> <img src="img/star.png" width="29px" height="29px"><img src="img/star.png" width="29px" height="29px"> 
+                </div>
+                <div class="card-body text-center card-color">
+                   <h3><span><i class="bi bi-currency-rupee"></i>7,499/-</span></h3>
+                    <h5 class="card-title"> 6-Months Plan</h5>
+                    <h6>Popular choice! Long-term savings and more support.</h6>
+                    <p class="card-text">Includes:
+
+All 3-Month Plan benefits,
+
+1 diet consultation every 2 months &
+
+Priority slot booking</p>
+                    <a href="#" class="btn btn-primary">Join now</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-sm-3 mt-2">
+            <div class="card card_body card-border border-1 rounded-4">
+                <div class="card-header card-color text-center">
+                    <h2>ELITE PRO MAX</h2>
+                    <img src="img/star.png" width="29px" height="29px"> <img src="img/star.png" width="29px" height="29px"><img src="img/star.png" width="29px" height="29px"><img src="img/star.png" width="29px" height="29px"> 
+                </div>
+                <div class="card-body text-center card-color">
+                   <h3><span><i class="bi bi-currency-rupee"></i>12,999/-</span></h3>
+                    <h5 class="card-title"> 12-Months Plan</h5>
+                    <h6>Ultimate value for fitness lovers..</h6>
+                    <p class="card-text">Includes:
+
+All 6-Month Plan benefits,
+
+1 free gym merchandise,
+
+4 personal training sessions/year</p>
+                    <a href="#" class="btn btn-primary">Join now</a>
+                </div>
+            </div>
+        </div>
+    </div>
+<!-- Pricing section end -->
