@@ -98,6 +98,12 @@
     color:#e21ad8;
 }
 
+.accordion-button {
+  background-color: #00aaff;
+  color: black;
+}
+
+
 /* Pricing section */
 
 .card-color{
@@ -115,3 +121,8 @@
 .star-icon{
     color:aliceblue;
 }
+
+.card-img {
+  width: fit-content; /* Automatically adjusts to image width */
+}
+
